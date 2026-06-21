@@ -13,7 +13,7 @@ body {
   /* border:1px solid black; */
   display: flex;
   justify-content: center;
-  height: 100vh;
+  height: 75vh;
   align-items: center;
 }
 .box-container {
@@ -66,4 +66,18 @@ button:hover {
 
 input::placeholder {
   color: rgb(206, 23, 23);
+}
+
+.refreshbtn {
+  /* border: 2px solid black; */
+  border-radius: 5px;
+  width: 250px;
+  background-color: salmon;
+  text-align:center;
+  padding: 10px;
+  font-size: 15px;
+  margin-top: 30px;
+  cursor: pointer;
+  margin-left:auto;
+  margin-right:80px;
 }

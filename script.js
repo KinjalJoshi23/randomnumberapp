@@ -29,3 +29,8 @@ btn.addEventListener("click", () => {
     }
 }
 )
+
+const refreshButton = document.getElementById("refreshbtn")
+refreshButton.onclick = function () {
+    window.location.reload();
+};
